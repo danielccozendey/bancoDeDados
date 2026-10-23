@@ -8,6 +8,6 @@
 --);
 
 
-SELECT *
-FROM catalogo
-ORDER BY id;
+-- SELECT *
+-- FROM catalogo
+-- ORDER BY id;
